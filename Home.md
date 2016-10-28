@@ -1,5 +1,7 @@
 ### Micetweaks v0.9.5 - mouse and touchpad automatic detector and sensitivity setter for Linux.
 
+Ready to run: http://gasionet.pl/app/Micetweaks.jar
+
 ![micetweaks](http://i.imgur.com/vJpiSrB.png)
 
 Application detects the moment when device is plugged into the USB port and sets individual config (speed and deceleration) to it.  
