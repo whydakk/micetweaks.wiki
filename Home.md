@@ -2,7 +2,7 @@
 
 Download: http://gasionet.pl/app/Micetweaks.jar
 
-![micetweaks](http://i.imgur.com/vJpiSrB.png)
+![micetweaks](http://imgur.com/iVrNqoc)
 
 Application detects the moment when device is plugged into the USB port and sets individual config (speed and deceleration) to it.  
 "Must have app" especially when using <B>KDE</B>, where you can set mouse acceleration only.  
