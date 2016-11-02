@@ -1,6 +1,6 @@
 ### Micetweaks v0.9.5 - mouse and touchpad automatic detector and sensitivity setter for Linux.
 
-Download: http://gasionet.pl/app/Micetweaks.jar
+Download: http://gasionet.pl/app/micetweaks.jar
 
 ![micetweaks](http://i.imgur.com/fiYcqLd.png)
 
